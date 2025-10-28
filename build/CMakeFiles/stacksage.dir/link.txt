@@ -1,0 +1,2 @@
+/usr/bin/ar qc libstacksage.a CMakeFiles/stacksage.dir/src/agent.cpp.o
+/usr/bin/ranlib libstacksage.a

@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/hot_loop.dir/Users/rodrigofidel/Dev/personal/StackSage/demos/hot_loop/main.cpp.o -o hot_loop  libstacksage.a

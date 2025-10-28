@@ -1,0 +1,6 @@
+/Users/rodrigofidel/Dev/personal/StackSage/build/CMakeFiles/stacksage.dir
+/Users/rodrigofidel/Dev/personal/StackSage/build/CMakeFiles/ss_collect.dir
+/Users/rodrigofidel/Dev/personal/StackSage/build/CMakeFiles/ss_parse.dir
+/Users/rodrigofidel/Dev/personal/StackSage/build/CMakeFiles/hot_loop.dir
+/Users/rodrigofidel/Dev/personal/StackSage/build/CMakeFiles/edit_cache.dir
+/Users/rodrigofidel/Dev/personal/StackSage/build/CMakeFiles/rebuild_cache.dir
